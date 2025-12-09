@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Hide Show Example</title>
+    <script src="https://code.jquery.com/jquery-1.7.1.min.js"></script>
+</head>
+<body>
+
+
+
+
+<h3>JavaScript Number:</h3>
+<p id="numberOutput"></p>
+
+<h3>Table:</h3>
+<div id="tableContainer"></div>
+
+<button id="hideTable">Hide Table</button>
+<button id="showTable">Show Table</button>
+<button id="toggleTable">Toggle Table</button>
+
+<script>
+ 
+
+    // --- Write a Number in JavaScript ---
+    let number = 10;
+    $("#numberOutput").text("The number is: " + number);
+
+    // --- Make a Simple Table Using JavaScript ---
+    let table = "<table border='1' cellpadding='8'>";
+    for (let i = 1; i <= 5; i++) {
+        table += "<tr><td>" + i + "</td></tr>";
+    }
+    table += "</table>";
+
+    $("#tableContainer").html(table);
+
+    // --- Hide/Show/Toggle the Table ---
+    $("#hideTable").click(function () {
+        $("#tableContainer").hide();
+    });
+
+    $("#showTable").click(function () {
+        $("#tableContainer").show();
+    });
+
+    $("#toggleTable").click(function () {
+        $("#tableContainer").toggle(1000);
+    });
+</script>
+
+</body>
+</html>
+
+
